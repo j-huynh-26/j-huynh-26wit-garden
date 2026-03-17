@@ -30,4 +30,12 @@ const GALLERY = [
     medium: "digital",
     github: "aloonsballoons"
   },
+
+  {
+    title: "Orange cat",
+    artist: "Jess Huynh"
+    file: "jess.png",      
+    medium: "digital",
+    github: "j-huynh26"
+  }
 ];
